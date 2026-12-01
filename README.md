@@ -49,22 +49,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 39,595 · **Forks**: 4,065 · **Open issues**: 571 · **Contributors**: 53
+- **Stars**: 39,592 · **Forks**: 4,064 · **Open issues**: 570 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1082 · **Open PRs**: 138 · **Closed issues**: 218 · **Open issues**: 353 · **Commits**: 1118
+- **Releases**: 39 · **Merged PRs**: 1082 · **Open PRs**: 138 · **Closed issues**: 218 · **Open issues**: 352 · **Commits**: 1118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 1 | 3 | 10 | 0 | 4 | 3 |
-| 90d | 2026-09-01 | 1 | 5 | 40 | 0 | 31 | 8 |
-| last180d | 2026-06-03 | 1 | 9 | 59 | 0 | 38 | 9 |
-| 360d | 2025-12-05 | 1 | 28 | 104 | 6 | 84 | 25 |
-| last720d | 2024-12-10 | 39 | 1082 | 138 | 218 | 353 | 1118 |
+| 30d | 2026-11-01 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-10-02 | 1 | 3 | 10 | 0 | 4 | 3 |
+| 90d | 2026-09-02 | 1 | 5 | 40 | 0 | 31 | 8 |
+| last180d | 2026-06-04 | 1 | 9 | 59 | 0 | 37 | 9 |
+| 360d | 2025-12-06 | 1 | 28 | 104 | 6 | 83 | 25 |
+| last720d | 2024-12-11 | 39 | 1082 | 138 | 218 | 352 | 1118 |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for UI-TARS-desktop lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:54:13Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:21:03Z._
