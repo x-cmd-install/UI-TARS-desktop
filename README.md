@@ -49,7 +49,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 39,601 · **Forks**: 4,086 · **Open issues**: 571 · **Contributors**: 52
+- **Stars**: 39,603 · **Forks**: 4,087 · **Open issues**: 571 · **Contributors**: 52
 
 ## Totals (cumulative)
 
@@ -59,12 +59,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 4 | 0 | 2 | 0 |
-| 90d | 2026-09-25 | 1 | 3 | 12 | 0 | 5 | 3 |
-| last180d | 2026-06-27 | 1 | 8 | 56 | 0 | 36 | 9 |
-| 360d | 2025-12-29 | 1 | 18 | 102 | 6 | 80 | 19 |
-| last720d | 2025-01-03 | 39 | 1082 | 137 | 218 | 353 | 1118 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 4 | 0 | 2 | 0 |
+| 90d | 2026-09-26 | 1 | 3 | 12 | 0 | 5 | 3 |
+| last180d | 2026-06-28 | 1 | 8 | 56 | 0 | 36 | 9 |
+| 360d | 2025-12-30 | 1 | 18 | 102 | 6 | 80 | 19 |
+| last720d | 2025-01-04 | 39 | 1082 | 137 | 218 | 353 | 1118 |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for UI-TARS-desktop lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:29:55Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:36:33Z._
