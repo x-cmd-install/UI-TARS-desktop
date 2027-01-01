@@ -2,10 +2,6 @@
 
 [English version](./README.md)
 
-> ⚠️ 此项目已归档（archived）。
-
-The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
-
 [![x-cmd/install — UI-TARS-desktop Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/UI-TARS-desktop.svg?lang=zh)](https://x-cmd.com/install/UI-TARS-desktop)
 
 ## 安装
@@ -13,18 +9,6 @@ The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and
 ```sh
 x install UI-TARS-desktop
 ```
-
-## 代码洞察
-
-合计: **238,861** 行代码（覆盖前 5 种语言、共 **1728** 个文件）。
-
-| 语言 | 代码 | 注释 | 空行 | 文件数 |
-|------|-----:|-----:|-----:|------:|
-| TypeScript | 112,242 | 22,578 | 17,659 | 1170 |
-| Yaml | 69,440 | 18 | 10,535 | 17 |
-| Tsx | 34,223 | 1,711 | 3,618 | 282 |
-| Json | 17,800 | 0 | 1 | 231 |
-| Css | 2,853 | 128 | 477 | 28 |
 
 ## OpenSSF Scorecard 评分
 
@@ -39,32 +23,26 @@ x install UI-TARS-desktop
 ## 源代码
 
 - **上游仓库**: <https://github.com/bytedance/UI-TARS-desktop>
-- **官网**: <https://agent-tars.com>
-- **许可证**: Apache-2.0
-
-## 发布
-
-- **最新版本**: `v0.3.1` (2026-10-08)
-- **最近提交**: 2026-10-09
+- **许可证**: NOASSERTION
 
 ## 流行度
 
-- **Star**: 39,589 · **Fork**: 4,083 · **开放 issue**: 571 · **贡献者**: 52
+- **Star**: 0 · **Fork**: 0 · **开放 issue**: 0 · **贡献者**: 0
 
 ## 累计统计
 
-- **发布数**: 39 · **已合并 PR**: 1082 · **开放 PR**: 137 · **已关闭 issue**: 218 · **开放 issue**: 353 · **提交数**: 1118
+- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 0
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 1 | 3 | 10 | 0 | 4 | 3 |
-| last180d | 2026-07-04 | 1 | 8 | 54 | 0 | 36 | 8 |
-| 360d | 2026-01-05 | 1 | 18 | 102 | 6 | 80 | 18 |
-| last720d | 2025-01-10 | 39 | 1082 | 137 | 218 | 353 | 1118 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## 改进这些数据
 
@@ -75,4 +53,4 @@ UI-TARS-desktop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:57:59Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:22:11Z._

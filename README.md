@@ -2,10 +2,6 @@
 
 [中文版本](./README.cn.md)
 
-> ⚠️ This project is archived.
-
-The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
-
 [![x-cmd/install — UI-TARS-desktop Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/UI-TARS-desktop.svg)](https://x-cmd.com/install/UI-TARS-desktop)
 
 ## Install
@@ -13,18 +9,6 @@ The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and
 ```sh
 x install UI-TARS-desktop
 ```
-
-## Code insight
-
-Total: **238,861** lines of code across **1728** files in the top 5 languages.
-
-| Language | Code | Comments | Blanks | Files |
-|----------|-----:|---------:|-------:|------:|
-| TypeScript | 112,242 | 22,578 | 17,659 | 1170 |
-| Yaml | 69,440 | 18 | 10,535 | 17 |
-| Tsx | 34,223 | 1,711 | 3,618 | 282 |
-| Json | 17,800 | 0 | 1 | 231 |
-| Css | 2,853 | 128 | 477 | 28 |
 
 ## OpenSSF Scorecard
 
@@ -39,32 +23,26 @@ Lowest-scoring checks:
 ## Source
 
 - **Upstream**: <https://github.com/bytedance/UI-TARS-desktop>
-- **Homepage**: <https://agent-tars.com>
-- **License**: Apache-2.0
-
-## Release
-
-- **Latest**: `v0.3.1` (2026-10-08)
-- **Last commit**: 2026-10-09
+- **License**: NOASSERTION
 
 ## Popularity
 
-- **Stars**: 39,589 · **Forks**: 4,083 · **Open issues**: 571 · **Contributors**: 52
+- **Stars**: 0 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 0
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1082 · **Open PRs**: 137 · **Closed issues**: 218 · **Open issues**: 353 · **Commits**: 1118
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 0
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 1 | 3 | 10 | 0 | 4 | 3 |
-| last180d | 2026-07-04 | 1 | 8 | 54 | 0 | 36 | 8 |
-| 360d | 2026-01-05 | 1 | 18 | 102 | 6 | 80 | 18 |
-| last720d | 2025-01-10 | 39 | 1082 | 137 | 218 | 353 | 1118 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -75,4 +53,4 @@ Install metadata for UI-TARS-desktop lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:58Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:22:10Z._
